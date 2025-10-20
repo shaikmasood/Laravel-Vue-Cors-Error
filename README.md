@@ -10,13 +10,13 @@ Step2 - Set header in Handle function
 
 		    $response = $next($request);
 
-        $response->headers->set('Access-Control-Allow-Origin', '*');
-        $response->headers->set('Access-Control-Allow-Methods', 'GET, POST');
-        $response->headers->set('Access-Control-Allow-Credentials', false); // set true if using authorization
-        $response->headers->set('Access-Control-Allow-Headers', 'X-Requested-With');
-        $response->headers->set('Content-Type', 'application/json');
+        	$response->headers->set('Access-Control-Allow-Origin', '*');
+        	$response->headers->set('Access-Control-Allow-Methods', 'GET, POST');
+        	$response->headers->set('Access-Control-Allow-Credentials', false); // set true if using authorization
+        	$response->headers->set('Access-Control-Allow-Headers', 'X-Requested-With');
+        	$response->headers->set('Content-Type', 'application/json');
 
-        return $response;
+        	return $response;
 		
 Step3 - If using Larvel 12 - Register middleware globally in **bootstrap/app.php**
 		
